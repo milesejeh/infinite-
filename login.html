@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>infinite</title>
+</head>
+<body>
+    <style>
+body{
+font-family: Arial;
+background:#090909e3;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+.container{
+background:rgb(18, 218, 181);
+padding:30px;
+border-radius:10px;
+width:300px;
+box-shadow:0 0 10px rgba(8, 8, 8, 0.918);
+}
+
+input{
+width:100%;
+padding:10px;
+margin:10px 0;
+}
+
+button{
+width:100%;
+padding:10px;
+background:#00ffe575;
+color:rgba(17, 18, 18, 0.989);
+border:none;
+cursor:pointer;
+}
+
+a{
+cursor:pointer;
+color:rgba(7, 8, 8, 0.904);
+}
+</style>
+
+<script>
+function showRegister(){
+document.getElementById("login").style.display="none";
+document.getElementById("register").style.display="block";
+}
+
+function showLogin(){
+document.getElementById("login").style.display="block";
+document.getElementById("register").style.display="none";
+}
+</script>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- Login Form -->
+<div id="login">
+<h2>Login</h2>
+
+<input type="email" placeholder="Email">
+<input type="password" placeholder="Password">
+
+<button>Login</button>
+
+<p>Don't have an account? 
+<a onclick="showRegister()">Register</a>
+</p>
+</div>
+
+<!-- Register Form -->
+<div id="register" style="display:none;">
+<h2>Register</h2>
+
+<input type="text" placeholder="Username">
+<input type="email" placeholder="Email">
+<input type="password" placeholder="Password">
+
+<button>Register</button>
+
+<p>Already have an account? 
+<a onclick="showLogin()">Login</a>
+</p>
+</div>
+
+</div>
+
+</body>
+</html>
